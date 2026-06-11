@@ -1,10 +1,10 @@
 const Day = () => {
   return (
-    <button>
-      triggerable bg
-      <p>{"Day of the weak"}</p>
-      <p>{"Date/Like/This"}</p>
-      <p>{"Motivational message"}</p>
+    <button className="day">
+      {/* triggerable bg */}
+      <p className="day-of-the-weak">Friday</p>
+      <p className="date-like-this">1447/12/25</p>
+      <p className="motivational-message">Keep Going!</p>
     </button>
   );
 };
