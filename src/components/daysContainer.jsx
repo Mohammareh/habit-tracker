@@ -1,14 +1,13 @@
 import { useState } from "react";
 import Day from "./day";
 
-const DaysContainer = ({ habit: { namee, str } }) => {
+const DaysContainer = ({ name, str }) => {
   const [streak, setStreak] = useState(0);
-  const name = "My new Habbit name";
 
   return (
     <>
       <h3>
-        {namee} Streak {str}
+        {name} Streak {str}
       </h3>
       <div className="daysContainer">
         <Day />
