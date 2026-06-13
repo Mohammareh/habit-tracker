@@ -25,6 +25,11 @@ body {
   border-radius: 10px;
 }
 
+.day-clicked {
+  background-color: rgb(25, 135, 85);
+  border-radius: 10px;
+}
+
 .day-of-the-weak,
 .motivational-message,
 .date-like-this {

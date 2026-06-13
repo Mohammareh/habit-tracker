@@ -15,7 +15,7 @@ function App() {
   const addDayContainer = () => {
     const newDayContainer = {
       id: nextId,
-      component: <DaysContainer name={info} str={67} key={nextId} />,
+      component: <DaysContainer name={info} key={nextId} />,
     };
     setDaysContainer([...daysContainers, newDayContainer]);
     setNextId(nextId + 1);

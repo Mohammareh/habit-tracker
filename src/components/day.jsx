@@ -1,9 +1,17 @@
 import { useState } from "react";
 
-const Day = () => {
+const Day = ({ setStreak, streak }) => {
   const [className, setClassName] = useState("day");
+  const [clicked, setClicked] = useState(false);
   function changeState() {
-    setClassName("day-clicked");
+    if (clicked) {
+      setClassName("day");
+      setStreak(streak - 1);
+    } else {
+      setClassName("day-clicked");
+      setStreak(streak + 1);
+    }
+    setClicked(!clicked);
   }
 
   return (
